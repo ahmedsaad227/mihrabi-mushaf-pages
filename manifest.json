@@ -1,0 +1,16 @@
+{
+ "edition": "Madinah Mushaf, 1441H print, Hafs an Asim",
+ "pages": 604,
+ "pattern": "p/NNN.jpg  (001..604, zero padded)",
+ "sizes": {
+  "1": "843x1140",
+  "2-604": "807x1205"
+ },
+ "bytes": 187902670,
+ "ayah_boxes": "ayat.json",
+ "provenance": {
+  "artwork": "King Fahd Glorious Quran Printing Complex, Madinah Mushaf (1441H), Hafs. Free digital use under the Complex terms: personal, institutional, print, publishing, websites and software, inside and outside Saudi Arabia.",
+  "image_mirror": "QuranHub/quran-pages-images (The Unlicense), kfgqpc/hafs-wasat, plus data/data.csv for rosette positions.",
+  "note": "This repository only repackages those public-domain mirrors; the page artwork is the Complex's."
+ }
+}
